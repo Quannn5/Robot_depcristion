@@ -124,37 +124,37 @@ sudo apt install \
   ros-humble-teleop-twist-keyboard \
   ros-humble-ros2-control \
   ros-humble-gazebo-ros2-control
-
+```
 Build
-Bash
+```Bash
 
 cd ~/robot_ws
 source /opt/ros/humble/setup.bash
 colcon build --packages-select robot_1
 source install/setup.bash
-
+```
 Run
 
 Show robot in RViz:
-Bash
+```Bash
 
 ros2 launch robot_1 display.launch.py
-
+```
 Show robot in Gazebo and RViz:
-Bash
+```Bash
 
 ros2 launch robot_1 gazebo.launch.py
-
+```
 Drive the robot from the keyboard in another terminal:
-Bash
+```Bash
 
 cd ~/robot_ws
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run teleop_twist_keyboard teleop_twist_keyboard
-
+```
 The robot now subscribes to /cmd_vel and publishes:
-
+```bash
     /odom
 
     /joint_states
@@ -164,12 +164,12 @@ The robot now subscribes to /cmd_vel and publishes:
     /camera/camera_sensor/image_raw
 
     /camera/camera_sensor/camera_info
-
+```
 Run with full GUI explicitly enabled:
-Bash
+```Bash
 
 ros2 launch robot_1 gazebo.launch.py use_gazebo_gui:=true enable_rviz:=true use_joint_state_gui:=true
-
+```
 The default Gazebo launch now starts a lighter setup for faster startup:
 
     custom world with a predefined camera
@@ -181,12 +181,12 @@ The default Gazebo launch now starts a lighter setup for faster startup:
     joint_state_publisher_gui disabled by default
 
 If the current machine has GUI/runtime issues, you can temporarily disable RViz or the joint GUI:
-Bash
+```Bash
 
 ros2 launch robot_1 gazebo.launch.py enable_rviz:=false use_joint_state_gui:=false
-
+```
 Package structure
-
+```bash
     urdf/: robot URDF exported from SolidWorks and adapted for ROS 2.
 
     meshes/: STL meshes for links.
@@ -196,7 +196,7 @@ Package structure
     rviz/: RViz configuration used by the launch file.
 
     config/: joint name list and ros2_control configurations.
-
+```
 Current Scope & Features
 
 This package successfully converts the original ROS 1 description to ROS 2 Humble. The robot model is fully functional in Gazebo simulation and RViz visualization with the following implemented features:
