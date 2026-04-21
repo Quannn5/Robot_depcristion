@@ -1,0 +1,514 @@
+<?xml version="1.0"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="robot_1">
+  <link name="base_footprint"/>
+  <joint
+    name="base"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="1.570796 0 0" /> 
+    <parent
+      link="base_footprint" />
+    <child
+      link="base_link" />
+  </joint>
+  
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.000173547770816379 0.0767619237719211 0.000223241905232763"
+        rpy="0 0 0" />
+      <mass
+        value="3.64401292657324" />
+      <inertia
+        ixx="0.00765607096986584"
+        ixy="3.45646757745338E-09"
+        ixz="-1.76409626488345E-05"
+        iyy="0.0128737626808264"
+        iyz="-6.28601643002168E-09"
+        izz="0.00767845308778218" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.949019607843137 0.898039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link
+    name="wheel2">
+    <inertial>
+      <origin
+        xyz="1.04083408558608E-16 -3.33066907387547E-16 0.0330456026058633"
+        rpy="0 0 0" />
+      <mass
+        value="1.68782065314112" />
+      <inertia
+        ixx="0.0041578634092606"
+        ixy="-5.47028083240512E-20"
+        ixz="4.27326151980306E-18"
+        iyy="0.0041578634092606"
+        iyz="4.33680868994202E-19"
+        izz="0.00698871829483655" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel2_joint"
+    type="continuous">
+    <origin
+      xyz="-0.0980493095530968 0.05 0.178303721771498"
+      rpy="-2.63885222173274 0 -1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel2" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="wheel1">
+    <inertial>
+      <origin
+        xyz="-2.08166817117217E-17 0 0.0330456026058632"
+        rpy="0 0 0" />
+      <mass
+        value="1.68782065314112" />
+      <inertia
+        ixx="0.0041578634092606"
+        ixy="1.16753811220177E-19"
+        ixz="-7.55600866533291E-19"
+        iyy="0.0041578634092606"
+        iyz="-1.82959116606929E-19"
+        izz="0.00698871829483656" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel1_joint"
+    type="continuous">
+    <origin
+      xyz="0.203439983329059 0.0499999999999973 -0.0042494098973805"
+      rpy="1.54993798305365 0 -1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel1" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="wheel3">
+    <inertial>
+      <origin
+        xyz="-4.85722573273506E-17 5.55111512312578E-17 0.0330456026058632"
+        rpy="0 0 0" />
+      <mass
+        value="1.68782065314112" />
+      <inertia
+        ixx="0.0041578634092606"
+        ixy="-5.04922227107118E-19"
+        ixz="-3.98526423988413E-18"
+        iyy="0.0041578634092606"
+        iyz="2.16840434497101E-19"
+        izz="0.00698871829483656" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/wheel3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel3_joint"
+    type="continuous">
+    <origin
+      xyz="-0.105400312677671 0.05 -0.174070230667893"
+      rpy="-0.544457119339542 0 -1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel3" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="arm1">
+    <inertial>
+      <origin
+        xyz="-0.00534027999622427 -0.0973189170106616 0.0249999999999992"
+        rpy="0 0 0" />
+      <mass
+        value="0.611876204186807" />
+      <inertia
+        ixx="0.00353334610814423"
+        ixy="-0.000189054758249812"
+        ixz="-4.33680868994202E-19"
+        iyy="9.84694275525497E-05"
+        iyz="-1.22867638331956E-18"
+        izz="0.00359313443353897" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/arm1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.949019607843137 0.898039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/arm1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm1_joint"
+    type="revolute">
+    <origin
+      xyz="-0.022414 0.17 -0.011375"
+      rpy="0 -1.0681 -3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="arm1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit lower="-1.57" upper="1.57" effort="100.0" velocity="1.0" />
+  </joint>
+  <link
+    name="arm2">
+    <inertial>
+      <origin
+        xyz="0.0527772567040683 -0.111211903584094 0.0278803783527176"
+        rpy="0 0 0" />
+      <mass
+        value="0.889203973374422" />
+      <inertia
+        ixx="0.00483709999816359"
+        ixy="0.00222569261952707"
+        ixz="-5.61381356674285E-06"
+        iyy="0.00120336991167622"
+        iyz="1.18293926610178E-05"
+        izz="0.00597724401914438" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/arm2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.949019607843137 0.898039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/arm2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm2_joint"
+    type="revolute">
+    <origin
+      xyz="-0.010959 -0.19971 0.016"
+      rpy="0 0 -1.6256" />
+    <parent
+      link="arm1" />
+    <child
+      link="arm2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit lower="-1.57" upper="1.57" effort="100.0" velocity="1.0" />
+  </joint>
+  <link
+    name="ef">
+    <inertial>
+      <origin
+        xyz="0.00293322064709156 0.00119980135704845 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0232832" />
+      <inertia
+        ixx="1.6239112457112E-05"
+        ixy="-4.18373095900117E-06"
+        ixz="4.2351647362715E-20"
+        iyy="2.47560018919077E-05"
+        iyz="1.62348066918344E-20"
+        izz="1.21878610156863E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/ef.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/ef.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ef_joint"
+    type="fixed">
+    <origin
+      xyz="0.12224 -0.25524 0.028"
+      rpy="0 0 -1.516" />
+    <parent
+      link="arm2" />
+    <child
+      link="ef" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="lidar">
+    <inertial>
+      <origin
+        xyz="5.55111512312578E-17 -0.025 -6.93889390390723E-18"
+        rpy="0 0 0" />
+      <mass
+        value="0.141371669411541" />
+      <inertia
+        ixx="6.1261056745001E-05"
+        ixy="-2.04897181507263E-37"
+        ixz="-3.05873646937431E-53"
+        iyy="6.36172512351933E-05"
+        iyz="-1.41172157875717E-21"
+        izz="6.1261056745001E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="-1.570796 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/lidar.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_1/meshes/lidar.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar_joint"
+    type="fixed">
+    <origin
+      xyz="-0.0439008499496591 0.16 0.0782296598584484"
+      rpy="1.570796 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  
+  <gazebo reference="lidar">
+    <material>Gazebo/Black</material> <sensor name="lidar_sensor" type="ray">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>true</always_on>
+      <visualize>true</visualize> <update_rate>10</update_rate> <ray>
+        <scan>
+          <horizontal>
+            <samples>360</samples> <resolution>1.000000</resolution>
+            <min_angle>-3.14159</min_angle> <max_angle>3.14159</max_angle> </horizontal>
+        </scan>
+        <range>
+          <min>0.090000</min> <max>12.0</max> <resolution>0.015000</resolution>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev> </noise>
+      </ray>
+      
+      <plugin name="scan" filename="libgazebo_ros_ray_sensor.so">
+        <ros>
+          <remapping>~/out:=scan</remapping> </ros>
+        <output_type>sensor_msgs/LaserScan</output_type>
+        <frame_name>lidar</frame_name> </plugin>
+    </sensor>
+  </gazebo>
+  
+  <gazebo>
+    <plugin name="omni_controller" filename="libgazebo_ros_planar_move.so">
+      <ros>
+        <remapping>cmd_vel:=cmd_vel</remapping>
+        <remapping>odom:=odom</remapping>
+      </ros>
+
+      <update_rate>100</update_rate>
+      <publish_rate>10</publish_rate>
+
+      <robot_base_frame>base_footprint</robot_base_frame>
+
+      <covariance_x>0.0001</covariance_x>
+      <covariance_y>0.0001</covariance_y>
+      <covariance_yaw>0.01</covariance_yaw>
+    </plugin>
+  </gazebo>
+  
+  <ros2_control name="GazeboSystem" type="system">
+    <hardware>
+      <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+    </hardware>
+    
+    <joint name="arm1_joint">
+      <command_interface name="position">
+        <param name="min">-1.57</param>
+        <param name="max">1.57</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+
+    <joint name="arm2_joint">
+      <command_interface name="position">
+        <param name="min">-1.57</param>
+        <param name="max">1.57</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </ros2_control>
+
+<gazebo>
+    <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+      <robot_param>robot_description</robot_param>
+      <robot_param_node>robot_state_publisher</robot_param_node>
+      
+      <parameters>$(find robot_1)/config/controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+</robot>
